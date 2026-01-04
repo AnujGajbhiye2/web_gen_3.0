@@ -10,3 +10,4 @@ __pycache__/
 cursor_prompts/
 data/
 logs/
+cleanup.py
