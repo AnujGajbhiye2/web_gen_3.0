@@ -1,0 +1,12 @@
+logs/
+builds/
+.env
+__pycache__/
+*.pyc
+tests/
+test-*.py
+test_*.py
+__pycache__/
+cursor_prompts/
+data/
+logs/
